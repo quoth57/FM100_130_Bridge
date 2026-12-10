@@ -1,0 +1,48 @@
+Name       mem-io-ctl.pld;
+Partno     ;
+Date       ;
+Revision   ;
+Designer   ;
+Company    ;
+Assembly   ;
+Location   ;
+Device     P22V10;
+
+/* *************** INPUT PINS *********************/
+Pin 7 = !CS;
+
+Pin 9 = RMI;
+Pin 10 = RWB;
+Pin 11 = !nEB;
+Pin 20 = HA9;
+Pin 22 = AUR;
+
+/* *************** OUTPUT PINS ********************/
+Pin 19 = A20;
+Pin 18 = A21;
+Pin 17 = A22;
+Pin 16 = A23;
+
+Pin 15 = !MMW;
+Pin 14 = !MMR;
+Pin 21 = AUG;
+Pin 23 = HL9;
+
+/* *************** LOGIC EQUATIONS ****************/
+A20 = 'b'0;
+A21 = 'b'0;
+A22 = 'b'0;
+A23 = 'b'0;
+
+MMR = nEB & RWB & RMI;
+MMW = nEB & !RWB & RMI;
+
+AUG = !HA9;
+HL9 = AUR;
+
+A20.oe = AUG;
+A21.oe = AUG;
+A22.oe = AUG;
+A23.oe = AUG;
+MMR.oe = AUG;
+MMW.oe = AUG;

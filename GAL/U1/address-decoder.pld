@@ -1,0 +1,56 @@
+Name       address-decoder.pld;
+Partno     ;
+Date       ;
+Revision   ;
+Designer   ;
+Company    ;
+Assembly   ;
+Location   ;
+Device     P22V10;
+
+/* *************** INPUT PINS *********************/
+Pin 1 = A0;
+Pin 2 = A1;
+Pin 3 = A2;
+Pin 4 = A3;
+Pin 5 = A4;
+Pin 6 = A12;
+Pin 7 = A11;
+Pin 8 = A10;
+Pin 9 = A9;
+Pin 10 = A8;
+Pin 11 = A6;
+Pin 13 = A15;
+Pin 14 = A14;
+Pin 15 = A13;
+Pin 16 = A5;
+Pin 17 = A7;
+
+Pin 18 = !nEB;
+Pin 19 = !IR;
+Pin 20 = AUG;
+
+/* *************** OUTPUT PINS ********************/
+Pin 23 = !CS;
+Pin 22 = !UBS;
+Pin 21 = !LBS;
+
+/* *************** LOGIC EQUATIONS ****************/
+/*
+ * F (1111) -> A15=1, A14=1, A13=1, A12=1
+ * D (1101) -> A11=1, A10=1, A9=0,  A8=1
+ * 2 (0010) -> A7=0,  A6=0,  A5=1,  A4=0
+ * 3 (0011) -> A3=0,  A2=0,  A1=1,  A0=1
+ */
+
+CS = nEB & IR
+   &  A15 &  A14 &  A13 &  A12  /* F */
+   &  A11 &  A10 & !A9  &  A8   /* D */
+   & !A7  & !A6  &  A5  & !A4   /* 2 */
+   & !A3  & !A2  &  A1  &  A0;  /* 3 */
+
+LBS = A0;
+UBS = !A0;
+
+LBS.oe = AUG;
+UBS.oe = AUG;

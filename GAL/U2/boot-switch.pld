@@ -1,0 +1,37 @@
+Name       boot-switch.pld;
+Partno     ;
+Date       ;
+Revision   ;
+Designer   ;
+Company    ;
+Assembly   ;
+Location   ;
+Device     P22V10;
+
+/* *************** INPUT PINS *********************/
+Pin 1 = !CS;
+Pin 2 = RWB;
+Pin 3 = !RMI;
+Pin 4 = !IOI;
+Pin 5 = !nEB;
+
+/* *************** OUTPUT PINS ********************/
+Pin [14..21] = [D0..7];  /* D0=14, D1=15, ..., D7=21 */
+Pin 22 = !IR;
+
+/* *************** LOGIC EQUATIONS ****************/
+/*
+ * D7=0, D6=1, D5=1, D4=0, D3=0, D2=0, D1=0, D0=0
+ */
+
+D7 = 'b'1;
+D6 = 'b'0; /* FD 2HD */
+D5 = 'b'0; /* FD 2D */
+D4 = 'b'1;
+D3 = 'b'1;
+D2 = 'b'1;
+D1 = 'b'1;
+D0 = 'b'1;
+
+[D0..7].oe = CS;
+IR = RWB & RMI & !IOI;
