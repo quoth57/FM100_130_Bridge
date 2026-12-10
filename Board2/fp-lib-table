@@ -1,0 +1,9 @@
+(fp_lib_table
+ (lib (name "FMBridge_282") (type "KiCad") (uri "${KIPRJMOD}/FMBridge_282.pretty") (options "") (descr ""))
+ (lib (name "FMBridge_Preserved") (type "KiCad") (uri "${KIPRJMOD}/FMBridge_Preserved.pretty") (options "") (descr ""))
+ (lib (name "fmbridge") (type "KiCad") (uri "${KIPRJMOD}/fmbridge.pretty") (options "") (descr ""))
+  (lib (name "FMBridge_SIP_Trial") (type "KiCad") (uri "${KIPRJMOD}/FMBridge_SIP_Trial.pretty") (options "") (descr "EXP822 trial only"))
+  (lib (name "FMBridge_Bourns_4600X")(type "KiCad")(uri "${KIPRJMOD}/FMBridge_Bourns_4600X.pretty")(options "")(descr "Bourns 4600X mechanical candidates"))
+
+  (lib (name "FMBridge_JST_VH")(type "KiCad")(uri "${KIPRJMOD}/FMBridge_JST_VH.pretty")(options "")(descr "Local JST VH test footprint"))
+)

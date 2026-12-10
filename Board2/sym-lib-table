@@ -1,0 +1,7 @@
+(sym_lib_table
+ (lib (name "FMBridge") (type "KiCad") (uri "${KIPRJMOD}/FMBridge.kicad_sym") (options "") (descr ""))
+ (lib (name "FMBridge_Exp485") (type "KiCad") (uri "${KIPRJMOD}/FMBridge_Exp485.kicad_sym") (options "") (descr ""))
+
+ (lib (name "FMBridge_EXP873") (type "KiCad") (uri "${KIPRJMOD}/FMBridge_EXP873.kicad_sym") (options "") (descr ""))
+ (lib (name "FMBridge_EXP875") (type "KiCad") (uri "${KIPRJMOD}/FMBridge_EXP875.kicad_sym") (options "") (descr ""))
+)

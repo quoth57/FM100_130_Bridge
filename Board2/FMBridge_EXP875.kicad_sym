@@ -1,0 +1,10 @@
+(kicad_symbol_lib (version 20231120) (generator "kicad_symbol_editor")
+(symbol "JPWR_2PIN" (pin_names (offset 0.508) (hide yes)) (in_bom yes) (on_board yes)
+ (property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))
+ (property "Value" "S2P-VH" (at 0 -7.62 0) (effects (font (size 1.016 1.016))))
+ (property "Footprint" "FMBridge_JST_VH:JST_VH_S2P-VH_1x02_P3.96mm_Horizontal" (at 0 0 0) (effects (font (size 1 1)) (hide yes)))
+ (symbol "JPWR_2PIN_0_1" (rectangle (start -7.62 5.08) (end 5.08 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))
+ (symbol "JPWR_2PIN_1_1"
+ (pin passive line (at 10.16 2.54 180) (length 5.08) (name "VCC" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016)))))
+ (pin passive line (at 10.16 -2.54 180) (length 5.08) (name "GND" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))))
+)

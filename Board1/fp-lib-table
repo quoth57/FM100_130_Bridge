@@ -1,0 +1,7 @@
+(fp_lib_table
+  (lib (name "FMBridge_Preserved")(type "KiCad")(uri "${KIPRJMOD}/FMBridge_Preserved.pretty")(options "")(descr "FMBridge experimental library"))
+  (lib (name "FMBridge_282")(type "KiCad")(uri "${KIPRJMOD}/FMBridge_282.pretty")(options "")(descr "FMBridge experimental library"))
+  (lib (name "fmbridge")(type "KiCad")(uri "${KIPRJMOD}/fmbridge.pretty")(options "")(descr "FMBridge experimental library"))
+
+  (lib (name "FMBridge_JST_VH")(type "KiCad")(uri "${KIPRJMOD}/FMBridge_JST_VH.pretty")(options "")(descr "Local JST VH test footprint"))
+)
